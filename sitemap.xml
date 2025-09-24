@@ -1,9 +1,8 @@
-
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.mtph.org/</loc></url>
-  <url><loc>https://www.mtph.org/careers/</loc></url>
-  <url><loc>https://www.mtph.org/news/2025/ehr-upgrade-announcement</loc></url>
-  <url><loc>https://www.mtph.org/vendor-portal/</loc></url>
-  <url><loc>https://www.mtph.org/patient/appointments</loc></url>
+  <url><loc>https://cturland.github.io/mtph-site/</loc></url>
+  <url><loc>https://cturland.github.io/mtph-site/careers/</loc></url>
+  <url><loc>https://cturland.github.io/mtph-site/news/press_release.html</loc></url>
+  <url><loc>https://cturland.github.io/mtph-site/vendor-portal/</loc></url>
+  <url><loc>https://cturland.github.io/mtph-site/patient/appointments</loc></url>
 </urlset>
