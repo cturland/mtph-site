@@ -1,0 +1,6 @@
+
+User-agent: *
+Disallow: /ehr-legacy/admin/
+Disallow: /admin/
+Disallow: /backup/
+Sitemap: https://www.mtph.org/sitemap.xml

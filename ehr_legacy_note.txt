@@ -1,0 +1,5 @@
+
+# EHR Legacy Note (INTERNAL)
+Last backup pushed to /backup/2025-08-31/
+Temporary admin portal at https://ehr-legacy.mtph.org/admin/ (lockout after 3 attempts)
+Default creds disabled; contact daisy.tran@mtph.org for rotation.
